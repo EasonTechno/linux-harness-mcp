@@ -1,0 +1,52 @@
+{
+  "name": "linux-harness-mcp",
+  "version": "0.1.0",
+  "description": "MCP server providing a Linux harness (shell, python, file management) over Streamable HTTP for agents without a Linux runtime of their own",
+  "main": "lib/index.js",
+  "bin": {
+    "lhm": "bin/lhm.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "keywords": [
+    "mcp",
+    "linux",
+    "harness",
+    "shell",
+    "python",
+    "file-management",
+    "agent",
+    "ai"
+  ],
+  "author": "Linux Harness Team",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "inquirer": "^8.2.7",
+    "ora": "^5.4.1",
+    "shelljs": "^0.8.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "lib/",
+    "scripts/",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/linux-harness-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/linux-harness-mcp/issues"
+  },
+  "homepage": "https://github.com/your-org/linux-harness-mcp#readme"
+}

@@ -1,0 +1,13 @@
+{
+    "servers": [
+        {
+            "name": "linux-harness",
+            "url": "https://stunned-deface-richly.ngrok-free.dev/mcp",
+            "type": "streamable-http",
+            "headers": {
+                "Authorization": "Basic RWFzb25aaGFvOkVhc29uMDkwMzE5",
+                "ngrok-skip-browser-warning": "any"
+            }
+        }
+    ]
+}
